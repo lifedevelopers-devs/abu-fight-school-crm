@@ -1,20 +1,13 @@
 {
   "id": "/",
-  "name": "ABU FIGHT SCHOOL",
-  "short_name": "ABU Fight",
-  "description": "ABU FIGHT SCHOOL - Sportchilar va ustozlar uchun boshqaruv tizimi",
+  "name": "CRM",
+  "short_name": "CRM",
+  "description": "Sportchilar va ustozlar uchun boshqaruv tizimi",
   "start_url": "/login/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#07090d",
   "theme_color": "#ff2d3f",
-  "categories": ["sports", "education", "fitness"],
-  "icons": [
-    {
-      "src": "/static/img/logo.jpg.jpg",
-      "type": "image/jpeg",
-      "purpose": "any"
-    }
-  ]
+  "categories": ["sports", "education", "fitness"]
 }

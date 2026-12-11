@@ -489,9 +489,9 @@ def dev_console(request):
 
 def manifest(request):
     data = {
-        "name": "ABU FIGHT SCHOOL",
-        "short_name": "ABU Fight",
-        "description": "ABU FIGHT SCHOOL - Sportchilar va ustozlar uchun boshqaruv tizimi",
+        "name": "CRM",
+        "short_name": "CRM",
+        "description": "Sportchilar va ustozlar uchun boshqaruv tizimi",
         "start_url": "/",
         "scope": "/",
         "display": "standalone",

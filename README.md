@@ -1,4 +1,4 @@
-# 🥊 ABU FIGHT SCHOOL — SaaS CRM System
+# 🥊 Sport CRM SaaS System
 
 [🇺🇿 O'zbekcha](#-ozbekcha) | [🇷🇺 Русский](#-русский) | [🇬🇧 English](#-english) | [🇩🇪 Deutsch](#-deutsch)
 
